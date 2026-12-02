@@ -1,0 +1,72 @@
+"""The official Python client for the FixtureOdds API: football stat-market odds and their price
+history. Docs: https://fixtureodds.com/docs"""
+
+from ._base import Page, RateLimit
+from ._client import AsyncFixtureOdds, FixtureOdds
+from ._errors import (
+    APIConnectionError,
+    APIError,
+    APITimeoutError,
+    AuthenticationError,
+    BadRequestError,
+    FixtureOddsError,
+    InternalServerError,
+    NotFoundError,
+    PaymentRequiredError,
+    PermissionDeniedError,
+    RateLimitError,
+)
+from ._types import (
+    Coverage,
+    Fixture,
+    FixtureLeague,
+    League,
+    Market,
+    OddsFormat,
+    Plan,
+    Price,
+    PriceChange,
+    PricePoint,
+    Selection,
+    Site,
+    SiteCoverage,
+    StatsFamily,
+    StatsMarket,
+    StatsPeriod,
+)
+from ._version import __version__
+
+__all__ = [
+    "APIConnectionError",
+    "APIError",
+    "APITimeoutError",
+    "AsyncFixtureOdds",
+    "AuthenticationError",
+    "BadRequestError",
+    "Coverage",
+    "Fixture",
+    "FixtureLeague",
+    "FixtureOdds",
+    "FixtureOddsError",
+    "InternalServerError",
+    "League",
+    "Market",
+    "NotFoundError",
+    "OddsFormat",
+    "Page",
+    "PaymentRequiredError",
+    "PermissionDeniedError",
+    "Plan",
+    "Price",
+    "PriceChange",
+    "PricePoint",
+    "RateLimit",
+    "RateLimitError",
+    "Selection",
+    "Site",
+    "SiteCoverage",
+    "StatsFamily",
+    "StatsMarket",
+    "StatsPeriod",
+    "__version__",
+]
