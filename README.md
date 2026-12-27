@@ -34,7 +34,7 @@ for fixture in client.list_fixtures(family="corners", limit=5):
 ...
 ```
 
-The `demo` key sees the next five upcoming fixtures with stat markets, with 7 days of price history, 10 requests a minute and 100 a day per IP address. For everything else, [start the free 3-day trial](https://fixtureodds.com/app/signup), create a key in the dashboard and keep it in your environment:
+The `demo` key sees the next five upcoming fixtures with stat markets, with 7 days of price history, 10 requests a minute and 100 a day per IP address. For everything else, [start the free 7-day trial](https://fixtureodds.com/app/signup), create a key in the dashboard and keep it in your environment:
 
 ```bash
 export FIXTUREODDS_API_KEY=fo_live_...
